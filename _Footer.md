@@ -1,0 +1,1 @@
+![Acciones del formulario](https://github.com/marcosmap1998/login2-html-css/blob/master/img-login-finished/login2.png)
